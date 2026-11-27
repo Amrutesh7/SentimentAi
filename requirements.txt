@@ -1,0 +1,14 @@
+# Install with a stable Python version supported by TensorFlow for your platform.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+tensorflow>=2.18,<2.22
+fastapi>=0.115,<1
+pydantic>=2.8,<3
+uvicorn[standard]>=0.30,<1
+streamlit>=1.50,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+PyYAML>=6,<7
+httpx>=0.27,<1
+pytest>=8,<9

@@ -1,0 +1,29 @@
+dataset:
+  path: data/raw/dynasent-v1.1-round01-yelp-train.jsonl
+  format: jsonl
+  text_column: sentence
+  label_column: gold_label
+  group_column: review_id
+  labels:
+    - negative
+    - neutral
+    - positive
+
+split:
+  train_size: 0.80
+  validation_size: 0.10
+  test_size: 0.10
+  random_state: 42
+
+preprocessing:
+  lowercase: true
+  max_vocab_size: 20000
+  max_sequence_length: 200
+  padding: post
+  truncating: post
+
+api:
+  max_text_length: 5000
+  max_batch_size: 500
+  max_csv_upload_bytes: 10485760
+  max_csv_rows: 10000

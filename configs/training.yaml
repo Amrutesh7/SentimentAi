@@ -1,0 +1,19 @@
+training:
+  epochs: 10
+  batch_size: 64
+  learning_rate: 0.001
+  optimizer: adam
+  loss: sparse_categorical_crossentropy
+  random_seed: 42
+  class_weight_imbalance_ratio: 1.5
+
+callbacks:
+  early_stopping:
+    enabled: true
+    patience: 3
+    monitor: val_loss
+    restore_best_weights: true
+  model_checkpoint:
+    enabled: true
+    monitor: val_loss
+    save_best_only: true

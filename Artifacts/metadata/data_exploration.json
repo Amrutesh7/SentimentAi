@@ -1,0 +1,48 @@
+{
+  "source_file": "data\\raw\\dynasent-v1.1-round01-yelp-train.jsonl",
+  "rows_before_cleaning": 94459,
+  "rows_after_cleaning": 80317,
+  "removed_rows": 14142,
+  "quality_checks": {
+    "rows": 94459,
+    "missing_text": 0,
+    "blank_text": 0,
+    "missing_label": 10071,
+    "missing_group": 0,
+    "unsupported_label": 3900,
+    "duplicate_text": 182,
+    "conflicting_duplicate_text": 30,
+    "label_counts_including_invalid": {
+      "neutral": 45076,
+      "positive": 21391,
+      "negative": 14021,
+      "nan": 10071,
+      "mixed": 3900
+    }
+  },
+  "class_counts": {
+    "negative": 14003,
+    "neutral": 44967,
+    "positive": 21347
+  },
+  "review_length_words": {
+    "mean": 13.339803528518246,
+    "median": 12.0,
+    "minimum": 1,
+    "maximum": 258
+  },
+  "sample_sentences_by_class": {
+    "negative": [
+      "I suffer with high blood pressure, headaches, type 2 diabetes and TMJ.",
+      "It was difficult to find the place."
+    ],
+    "neutral": [
+      "I placed my order of \"sticky ribs\" as an appetizer and the \"angry chicken\" as my entree.",
+      "There is mandatory valet parking, so make sure you get everything you need from the car!"
+    ],
+    "positive": [
+      "Roto-Rooter is always good when you need someone right away.",
+      "It's so worth the price of cox service over headaches of not being able to publish anything in a short amount of time on the Internet or frankly just stream in different rooms without buffering constantly."
+    ]
+  }
+}

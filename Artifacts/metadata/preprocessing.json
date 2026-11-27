@@ -1,0 +1,36 @@
+{
+  "source_file": "data\\raw\\dynasent-v1.1-round01-yelp-train.jsonl",
+  "raw_quality_summary": {
+    "rows": 94459,
+    "missing_text": 0,
+    "blank_text": 0,
+    "missing_label": 10071,
+    "missing_group": 0,
+    "unsupported_label": 3900,
+    "duplicate_text": 182,
+    "conflicting_duplicate_text": 30,
+    "label_counts_including_invalid": {
+      "neutral": 45076,
+      "positive": 21391,
+      "negative": 14021,
+      "None": 10071,
+      "mixed": 3900
+    }
+  },
+  "split_sizes": {
+    "train": 63680,
+    "validation": 8268,
+    "test": 8352
+  },
+  "max_sequence_length": 200,
+  "lowercase": true,
+  "padding": "post",
+  "truncating": "post",
+  "vocabulary_size": 20000,
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "random_state": 42
+}

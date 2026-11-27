@@ -1,0 +1,13 @@
+model:
+  architecture: lstm
+  embedding_dim: 128
+  lstm_units: 64
+  dense_units: 32
+  dropout: 0.3
+  num_classes: 3
+  vocabulary_size: 20000
+  max_sequence_length: 200
+  labels:
+    - Negative
+    - Neutral
+    - Positive

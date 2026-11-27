@@ -1,0 +1,49 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets and processed training arrays
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Include only artifacts required to run and present the deployed application
+Artifacts/*
+!Artifacts/models/
+!Artifacts/tokenizers/
+!Artifacts/metadata/
+Artifacts/models/*
+!Artifacts/models/.gitkeep
+!Artifacts/models/best_lstm.keras
+Artifacts/tokenizers/*
+!Artifacts/tokenizers/.gitkeep
+!Artifacts/tokenizers/tokenizer.json
+Artifacts/metadata/*
+!Artifacts/metadata/.gitkeep
+!Artifacts/metadata/*.json
+!Artifacts/metadata/*.png
+
+# Notebook and editor noise
+.ipynb_checkpoints/
+.vscode/
+.idea/
